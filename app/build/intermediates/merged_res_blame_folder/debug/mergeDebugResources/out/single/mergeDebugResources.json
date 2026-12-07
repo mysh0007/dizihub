@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-debug-52:/font_cairo.ttf.flat",
+        "source": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-main-54:/font/cairo.ttf"
+    },
+    {
+        "merged": "com.mysh.dizihub.app-debug-52:/drawable_ic_launcher.xml.flat",
+        "source": "com.mysh.dizihub.app-main-54:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-debug-52:/xml_file_paths.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-main-54:/xml/file_paths.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-debug-52:/drawable_ic_launcher.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-main-54:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mysh.dizihub.app-debug-52:/drawable_app_banner.xml.flat",
+        "source": "com.mysh.dizihub.app-main-54:/drawable/app_banner.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-debug-52:/drawable_app_banner.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.11.1/com.mysh.dizihub.app-main-54:/drawable/app_banner.xml"
+    }
+]

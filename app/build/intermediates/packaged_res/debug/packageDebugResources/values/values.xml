@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#090D16</color>
+    <color name="black">#000000</color>
+    <color name="brand">#F97316</color>
+    <color name="surface">#131C2E</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">DiziHub</string>
+    <style name="Theme.DiziHub" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

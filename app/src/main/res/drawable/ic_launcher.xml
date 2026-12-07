@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- خلفية داكنة -->
+    <path
+        android:fillColor="#0A0F18"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- هالة برتقالية خفيفة -->
+    <path
+        android:fillColor="#26F97316"
+        android:pathData="M54,10 A44,44 0 1,1 53.9,10 Z" />
+    <!-- حلقة DiziHub البرتقالية -->
+    <path
+        android:pathData="M54,20 A34,34 0 1,1 53.9,20 Z"
+        android:strokeColor="#F97316"
+        android:strokeWidth="7"
+        android:fillColor="#00000000" />
+    <!-- مثلث التشغيل -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,38 L72,54 L46,70 Z" />
+    <!-- نقطة توهّج -->
+    <path
+        android:fillColor="#FB923C"
+        android:pathData="M74,38 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+</vector>
