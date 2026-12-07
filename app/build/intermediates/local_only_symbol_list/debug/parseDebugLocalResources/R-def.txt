@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+color background
+color black
+color brand
+color surface
+color white
+drawable app_banner
+drawable ic_launcher
+font cairo
+string app_name
+style Theme.DiziHub
+xml file_paths
